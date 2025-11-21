@@ -14,9 +14,6 @@ Tauriでクロスプラットフォームで使えるWebアプリができると
 ### インストール
 
 ```bash
-git clone <repository-url>
-cd task-manager
-
 npm install
 
 # 開発モード
